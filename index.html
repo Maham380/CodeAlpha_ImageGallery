@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Modern Image Gallery | CodeAlpha</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Image Gallery</h1>
+  <p>Modern Responsive Gallery with Lightbox</p>
+</header>
+
+<!-- Filter Buttons -->
+<div class="filter-bar">
+  <button class="active" data-filter="all">All</button>
+  <button data-filter="nature">Nature</button>
+  <button data-filter="city">City</button>
+  <button data-filter="animals">Animals</button>
+</div>
+
+<!-- Gallery -->
+<section class="gallery">
+
+  <!-- Nature Images -->
+  <div class="item nature"><img src="https://picsum.photos/id/1015/600/400" alt="Nature"></div>
+  <div class="item nature"><img src="https://picsum.photos/id/1016/600/400" alt="Nature"></div>
+  <div class="item nature"><img src="https://picsum.photos/id/1020/600/400" alt="Nature"></div>
+  <div class="item nature"><img src="https://picsum.photos/id/1021/600/400" alt="Nature"></div>
+
+  <!-- City Images -->
+  <div class="item city"><img src="https://picsum.photos/id/1011/600/400" alt="City"></div>
+  <div class="item city"><img src="https://picsum.photos/id/1012/600/400" alt="City"></div>
+  <div class="item city"><img src="https://picsum.photos/id/1031/600/400" alt="City"></div>
+  <div class="item city"><img src="https://picsum.photos/id/1035/600/400" alt="City"></div>
+
+  <!-- Animal Images -->
+  <div class="item animals"><img src="https://picsum.photos/id/1025/600/400" alt="Animal"></div>
+  <div class="item animals"><img src="https://picsum.photos/id/1024/600/400" alt="Animal"></div>
+  <div class="item animals"><img src="https://picsum.photos/id/237/600/400" alt="Animal"></div>
+  <div class="item animals"><img src="https://picsum.photos/id/219/600/400" alt="Animal"></div>
+
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox">
+  <span class="close">&times;</span>
+  <button class="nav prev">&#10094;</button>
+  <img class="lightbox-img" alt="Preview">
+  <button class="nav next">&#10095;</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
